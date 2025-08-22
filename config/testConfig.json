@@ -1,0 +1,20 @@
+{
+  "baseURL": "https://www.mollyjogger.com",
+  "productPages": [
+    "https://www.mollyjogger.com/products/scrimshaw-heirloom-knife-kit"
+  ],
+  "timeouts": {
+    "pageLoad": 30000,
+    "elementWait": 5000
+  },
+  "retries": 1,
+  "viewport": {
+    "width": 1920,
+    "height": 1080
+  },
+  "headers": {},
+  "cookies": [],
+  "errorTolerance": {
+    "treatConsoleWarningsAsFailures": true
+  }
+}
